@@ -1,0 +1,39 @@
+# --- Arduino / ESP32 Ignore Rules ---
+# Compiled binaries and hex files
+*.hex
+*.bin
+*.elf
+*.map
+*.d
+
+# Build directories (Arduino IDE 2.0+ and CLI)
+build/
+bin/
+out/
+
+# Library dependencies
+# It is better to manage libraries via library.properties or README
+# than to commit the entire library source code.
+libraries/
+
+# --- IDE and Editor Files ---
+# VS Code / Cursor
+.vscode/
+.cursor/
+*.code-workspace
+
+# Arduino IDE temporary files
+*~
+*.swp
+*.bak
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Secrets ---
+# Don't commit files that might contain WiFi passwords if you move them to a separate file
+secrets.h
+config.h
+.env
